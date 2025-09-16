@@ -1,0 +1,153 @@
+body{
+  
+}
+*{
+    margin: 0;
+    padding: 0;
+    color: white;
+   
+}
+.main{
+    /* position: absolute; */
+    height: 100%;
+    width: 100%;
+    background-color: #000000;
+    padding: 10px;
+
+}
+.head{
+    display: flex;
+    justify-content: center;
+    align-content: end;
+    align-items: end;
+    gap: 25px;
+    background-color:black;
+    position: sticky;
+    top: 0;
+    
+    
+}
+.head .nav{
+    display: flex;
+    gap:15px;
+    align-self: center;
+}
+.head .nav a{
+    text-decoration: none;
+    font-size: 19px;
+    
+
+}
+.logo .log{
+    height: 35px;
+    width: 30px;
+    background-color: #fff;
+}
+.hero{
+
+    margin: auto;
+    margin-top: 15px;
+    padding: 15px;
+    width: 95%;
+    height: 530px;
+    /* border: #fff 1px solid; */
+    display: flex;
+    justify-content: space-between;
+    background-color: #121212
+    
+}
+.hero .left{
+    /* align-items: center; */
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+.left h2{
+    margin-top: 25px;
+    font-size: 75px;
+}
+b{
+    color: rgb(255, 217, 0);
+}
+.left h3{
+
+    font-size:40px ;
+}
+.left h4{
+
+    font-size:24px ;
+    color: green;
+}
+.mypic{
+    margin: 5px;
+    height:530px ;
+    width:450px ;
+}
+
+
+
+.cards{
+    margin:20px ;
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: space-around;
+    
+  
+
+ 
+    
+
+}
+.card{
+   
+    margin: 10px;
+    padding: 5px;
+    height: 450px;
+    width: 320px;
+    border: 1px rgba(255, 255, 255,0.6) solid;
+    gap: 10px;
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    border-radius: 5px;
+}
+.card h2{
+    text-align: center;
+    color: aqua;
+    font-size: 35px;
+}
+.pr .prim{
+    margin: auto;
+   
+    height: 250px;
+    width:310px ;
+}
+.exer{
+    margin-top: 0px;
+    padding: 5px;
+    display: flex;
+    justify-content: space-around;
+    background-color: #1d1c1c;
+}
+.exer h2{
+    color: rgb(255, 230, 0);
+    font-size: 45px;
+}
+.exer h3{
+
+}
+.about{
+    background-color: #121212;
+    padding: 10px;
+}
+.about h2{
+    font-size: 40px;
+    color: rgb(255, 238, 0);
+    text-align: center;
+}
+.about h3{
+    font-size: 22px;
+    color: rgb(1, 238, 255);
+}
